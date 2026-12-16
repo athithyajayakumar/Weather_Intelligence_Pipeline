@@ -1,0 +1,4 @@
+Example,Timestamp,Probability,Actual,Predicted,Event,Observed Temperature
+True Positive,2021-01-18 09:00:00,0.522295,1,1,Extreme Heat,30.4
+False Negative,2021-01-18 11:00:00,0.402993,1,0,Extreme Heat,30.4
+False Positive,2021-01-20 08:00:00,0.546988,0,1,No Extreme Event,29.8

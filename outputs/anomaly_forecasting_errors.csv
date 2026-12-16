@@ -1,0 +1,17 @@
+Variable,Horizon,Weather Condition,MAE
+temperature,1,Normal,0.7322410768080095
+temperature,1,Anomalous,0.8450571197797483
+temperature,6,Normal,1.2982382248489304
+temperature,6,Anomalous,1.4264099964168049
+temperature,12,Normal,1.3936203140950125
+temperature,12,Anomalous,1.6206565922364267
+temperature,24,Normal,1.5443471389361514
+temperature,24,Anomalous,1.931363483894224
+relative_humidity,1,Normal,4.1458787659467
+relative_humidity,1,Anomalous,4.562899743256715
+relative_humidity,6,Normal,7.084308607891275
+relative_humidity,6,Anomalous,7.927063475647975
+relative_humidity,12,Normal,6.917951973318527
+relative_humidity,12,Anomalous,8.11273582500287
+relative_humidity,24,Normal,7.36629217418971
+relative_humidity,24,Anomalous,8.254972406826038
